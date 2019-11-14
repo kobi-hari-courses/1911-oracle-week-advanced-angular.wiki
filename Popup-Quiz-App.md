@@ -31,7 +31,7 @@ In this project we will demostrate the following:
 | 15 | [Add NgRx Devtools](https://github.com/kobi2294/OracleWeek2019/commit/e80a0b2c8db437bb86fe00ca6570369d8b960b57) | Added the NgRx devtools by running `ng add @ngrx/store-devtools` |
 | 16 | [Added Reducer](https://github.com/kobi2294/OracleWeek2019/commit/fec1493c3d57dae1ee3f8e7d48a30e90c3c57630) | Added reducer with initial state. Added the reducer (and slice) to the store |
 | 17 | [First Selector](https://github.com/kobi2294/OracleWeek2019/commit/632523dfe13131a6db8644acd5c31005696a0ab0) | Added current question selector and used it in the question presenter |
-
+| 18 | [Grouped Selectors](https://github.com/kobi2294/OracleWeek2019/commit/28f5366bf790fc779cd1894d07dab0c94d80fa5f) | Grouped all selectors under the name `QuizSelectors` |
 
 
 ## Version Information
