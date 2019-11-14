@@ -1,0 +1,35 @@
+# Popup Quiz App
+In this project we will demostrate the following:
+- Material Design
+    - Adding Material Design to the project
+    - Defining A Custom Theme and some CSS Variables to be consumed in our components
+    - How to manage the application layout using CSS Grid and Flex
+- NgRx
+    - Adding NgRx Store to the project
+    - Defining the main state
+    - Defining the possible actions
+    - Defining the reducers
+    - Defining Selectors for various aspects of the state
+    - Consuming the state in the components
+## Commits
+| # | Link | Description |
+|---|---|---|
+| 1 | [Initial application](https://github.com/kobi2294/OracleWeek2019/commit/a42fa8b77d422a52c822ee0b77c81c6ee6b3c5ae) |  Created an empty application using the angular CLI: `ng new redux-pop-quiz` | 
+| 2 | [Added Material Design](https://github.com/kobi2294/OracleWeek2019/commit/dea3a489c6ce8553b0d876ca2d8f229b1732d56e) | Added angular material using the cli: `ng add @angular/material` |
+| 3 | [Custom Theme](https://github.com/kobi2294/OracleWeek2019/commit/ee30749186f2937f842760718a0974312aed606f) | Defined the theme palettes in partial `_common.scss `and generated the material styles in `styles.scss` | 
+| 4 | [Tested theme](https://github.com/kobi2294/OracleWeek2019/commit/4718c3e39b6c1ab8ebad8e11d57d08bd7db32acb) | Used some angular material components like icon and button to test the new theme |
+| 5 | [Grid, Flex layout](https://github.com/kobi2294/OracleWeek2019/commit/6111cb9814533865f492a9ecbfeab4f5f7c3084d) | Created layout where each element is either grid or flex for easier layout management |
+| 6 | [CSS Variables](https://github.com/kobi2294/OracleWeek2019/commit/08b690158f1c4518d5cf1f383190d133b13a7f04) | Added CSS Variables to the `styles.scss` file and tested some of them in the app component |
+| 7 | [Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) | Added material toolbar with logo and caption |
+| 8 | [Progress Component](https://github.com/kobi2294/OracleWeek2019/commit/ca24e67db944a5ab8bcd8a469bafe341edf73cd0) | Added progress component, that presents a list of indicators telling which questions were answered correctly, incorrectly or not at all |
+| 9 | [Question Component](https://github.com/kobi2294/OracleWeek2019/commit/f55a59c253e9c7efc0b04cd5de700e4912ba7f26) | Added question presenter component, that presents a question, a list of answers, and allow the user to pick one |
+
+## Version Information
+|||
+|---|---|
+| Node| 12.11.0 |
+| Npm | 6.11.3 |
+| Angular CLI | 8.3.12 |
+| RxJS | 6.4.0 |
+| Angular Material | 8.2.3 |
+
