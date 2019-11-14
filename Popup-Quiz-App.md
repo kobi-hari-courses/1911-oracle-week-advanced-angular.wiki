@@ -29,6 +29,8 @@ In this project we will demostrate the following:
 | 13 | [Add NgRx Store](https://github.com/kobi2294/OracleWeek2019/commit/9363f12bf672d8e2e6a22c2ca89a8c2591147aba) | Added NgRx store using `ng add @ngrx/store` and defined state and feature key |
 | 14 | [Initial State](https://github.com/kobi2294/OracleWeek2019/commit/3703a1ee0dfd24939c3684584bc9ef27eb74c07b) | Defined initial state |
 | 15 | [Add NgRx Devtools](https://github.com/kobi2294/OracleWeek2019/commit/e80a0b2c8db437bb86fe00ca6570369d8b960b57) | Added the NgRx devtools by running `ng add @ngrx/store-devtools` |
+| 16 | [Added Reducer](https://github.com/kobi2294/OracleWeek2019/commit/fec1493c3d57dae1ee3f8e7d48a30e90c3c57630) | Added reducer with initial state. Added the reducer (and slice) to the store |
+| 17 | [First Selector](https://github.com/kobi2294/OracleWeek2019/commit/632523dfe13131a6db8644acd5c31005696a0ab0) | Added current question selector and used it in the question presenter |
 
 
 
