@@ -26,6 +26,10 @@ In this project we will demostrate the following:
 | 10 | [Quiz Done Component](https://github.com/kobi2294/OracleWeek2019/commit/4b3d434d9006b5bdcc0db6828664078a01cc03b8) | Added a component with message that appears when the quiz is completed |
 | 11 | [Router paths](https://github.com/kobi2294/OracleWeek2019/commit/875e50658e80bf12f41a21ceea025bd78d3f120a) | Configured router paths and outlet styling |
 | 12 | [Model Entities](https://github.com/kobi2294/OracleWeek2019/commit/3898949f14fae2882ff10412945c7ac2e50989c5) | Added model entities Question and Answer, and some mock data |
+| 13 | [Add NgRx Store](https://github.com/kobi2294/OracleWeek2019/commit/9363f12bf672d8e2e6a22c2ca89a8c2591147aba) | Added NgRx store using `ng add @ngrx/store` and defined state and feature key |
+| 14 | [Initial State](https://github.com/kobi2294/OracleWeek2019/commit/3703a1ee0dfd24939c3684584bc9ef27eb74c07b) | Defined initial state |
+
+
 ## Version Information
 |||
 |---|---|
