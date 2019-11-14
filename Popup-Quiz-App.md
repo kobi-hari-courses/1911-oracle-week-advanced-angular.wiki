@@ -32,6 +32,7 @@ In this project we will demostrate the following:
 | 16 | [Added Reducer](https://github.com/kobi2294/OracleWeek2019/commit/fec1493c3d57dae1ee3f8e7d48a30e90c3c57630) | Added reducer with initial state. Added the reducer (and slice) to the store |
 | 17 | [First Selector](https://github.com/kobi2294/OracleWeek2019/commit/632523dfe13131a6db8644acd5c31005696a0ab0) | Added current question selector and used it in the question presenter |
 | 18 | [Grouped Selectors](https://github.com/kobi2294/OracleWeek2019/commit/28f5366bf790fc779cd1894d07dab0c94d80fa5f) | Grouped all selectors under the name `QuizSelectors` |
+| 19 | [Actions](https://github.com/kobi2294/OracleWeek2019/commit/8541f2d878e2bb4327089a731e202c70621aaf9d) | Added Reset and Answer actions and grouped them into `QuizActions` name |
 
 
 ## Version Information
