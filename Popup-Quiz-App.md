@@ -23,6 +23,7 @@ In this project we will demostrate the following:
 | 7 | [Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) | Added material toolbar with logo and caption |
 | 8 | [Progress Component](https://github.com/kobi2294/OracleWeek2019/commit/ca24e67db944a5ab8bcd8a469bafe341edf73cd0) | Added progress component, that presents a list of indicators telling which questions were answered correctly, incorrectly or not at all |
 | 9 | [Question Component](https://github.com/kobi2294/OracleWeek2019/commit/f55a59c253e9c7efc0b04cd5de700e4912ba7f26) | Added question presenter component, that presents a question, a list of answers, and allow the user to pick one |
+| 10 | [Quiz Done Component](https://github.com/kobi2294/OracleWeek2019/commit/4b3d434d9006b5bdcc0db6828664078a01cc03b8) | Added a component with message that appears when the quiz is completed |
 
 ## Version Information
 |||
