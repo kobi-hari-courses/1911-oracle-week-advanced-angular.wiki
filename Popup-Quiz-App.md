@@ -33,7 +33,8 @@ In this project we will demostrate the following:
 | 17 | [First Selector](https://github.com/kobi2294/OracleWeek2019/commit/632523dfe13131a6db8644acd5c31005696a0ab0) | Added current question selector and used it in the question presenter |
 | 18 | [Grouped Selectors](https://github.com/kobi2294/OracleWeek2019/commit/28f5366bf790fc779cd1894d07dab0c94d80fa5f) | Grouped all selectors under the name `QuizSelectors` |
 | 19 | [Actions](https://github.com/kobi2294/OracleWeek2019/commit/8541f2d878e2bb4327089a731e202c70621aaf9d) | Added Reset and Answer actions and grouped them into `QuizActions` name |
-
+| 20 | [Reducers](https://github.com/kobi2294/OracleWeek2019/commit/360089d30d4c86da4f075476f20a16fa78a3bb74) | Improved Selectors to minimize state, and added reducer logic |
+| 21 | [Progress Wired to Store](https://github.com/kobi2294/OracleWeek2019/commit/95fd3facbdbd348f0023233ed958e5b82a0567c6) | Added selector for progress component and modified bindings |
 
 ## Version Information
 |||
