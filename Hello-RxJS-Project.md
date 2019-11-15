@@ -12,6 +12,10 @@ In this project we will demonstrate the following:
     - Creating a Behavior Subject
     - Using behavior subject to implement statefull services
     - The difference between using `Subject` and `BehaviorSubject`
+- Consuming Observables in Components
+    - Using the async pipe
+    - Using `ngIf` aliases to improve stability and readability
+
 - Operators
     - Using the `map` operator
     - Using the `switchMap` operator
@@ -37,6 +41,10 @@ In this project we will demonstrate the following:
 | # | Link | Description |
 |---|---|---|
 | 8 | [Subject](https://github.com/kobi2294/OracleWeek2019/commit/59daac09f07946b30439dbfa42f744b140d171a0) | Now using subject instead of Observable, and the observers are now in sync, but observer 2 misses several values |
-| 9 | [Behavior Subject(https://github.com/kobi2294/OracleWeek2019/commit/1f359342de370d945c143cb083ea54682e5ba124) | Now using `Behavior Subject` So the observers get notified on the "current" value and remain in sync for changes |
+| 9 | [Behavior Subject](https://github.com/kobi2294/OracleWeek2019/commit/1f359342de370d945c143cb083ea54682e5ba124) | Now using `Behavior Subject` So the observers get notified on the "current" value and remain in sync for changes |
 | 10 | [Counter Service](https://github.com/kobi2294/OracleWeek2019/commit/ec6e733b75b5e2402f8a5ca3a10af1fda5a9c3ca) | Created a stateful service that contains a single number exposed as observable |
 
+### Using Observables in Components
+| # | Link | Description |
+|---|---|---|
+| 11 | [Async Pipe](https://github.com/kobi2294/OracleWeek2019/commit/b99e93cabaa0b7b42fd92f859525d34fd03ed98d) | Created counter presenter and editor components and demonstrated how using subject causes bug |
