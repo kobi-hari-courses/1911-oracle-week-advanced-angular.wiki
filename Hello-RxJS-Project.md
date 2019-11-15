@@ -1,0 +1,1 @@
+In this project we will demonstrate the abilities of RxJS
