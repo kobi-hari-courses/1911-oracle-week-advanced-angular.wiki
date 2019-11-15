@@ -30,6 +30,13 @@ In this project we will demonstrate the following:
 | 3 | [Creating Observers](https://github.com/kobi2294/OracleWeek2019/commit/3511e9e78360ea03bf5b661f37be707b0e3c1048) | Created a helper function that instantiates an observer with specific id |
 | 4 | [Creating Observable](https://github.com/kobi2294/OracleWeek2019/commit/63692ef2171f711cb1dd068aad5da88e29c8659b) | Created observable and subscribed observer |
 | 5 | [Offset Observers](https://github.com/kobi2294/OracleWeek2019/commit/750877d70fb1c6eb3ef251f5ddf8430b0aa48d36) | Created additional observer that subscribes later, showing they have different streams |
+| 6 | [Interval Operator](https://github.com/kobi2294/OracleWeek2019/commit/407806bd5acb7f4c6cb3af1f3fd088032b23e6e2) | Using the interval operator to create an infinite stream of numbers | 
+| 7 | [Unsubscribing](https://github.com/kobi2294/OracleWeek2019/commit/942e7509d68a24231b61d2fd20634f60de7c6d83) | Using the `Subscription` object to unsubscribe from the observables when finished and avoid memory leaks | 
 
-
+### Fun with Subjects
+| # | Link | Description |
+|---|---|---|
+| 8 | [Subject](https://github.com/kobi2294/OracleWeek2019/commit/59daac09f07946b30439dbfa42f744b140d171a0) | Now using subject instead of Observable, and the observers are now in sync, but observer 2 misses several values |
+| 9 | [Behavior Subject(https://github.com/kobi2294/OracleWeek2019/commit/1f359342de370d945c143cb083ea54682e5ba124) | Now using `Behavior Subject` So the observers get notified on the "current" value and remain in sync for changes |
+| 10 | [Counter Service](https://github.com/kobi2294/OracleWeek2019/commit/ec6e733b75b5e2402f8a5ca3a10af1fda5a9c3ca) | Created a stateful service that contains a single number exposed as observable |
 
