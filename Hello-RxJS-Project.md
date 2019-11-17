@@ -48,3 +48,9 @@ In this project we will demonstrate the following:
 | # | Link | Description |
 |---|---|---|
 | 11 | [Async Pipe](https://github.com/kobi2294/OracleWeek2019/commit/b99e93cabaa0b7b42fd92f859525d34fd03ed98d) | Created counter presenter and editor components and demonstrated how using subject causes bug |
+
+### Colors Example - Operators
+| # | Link | Description |
+|---|---|---|
+| 12 | [Colors Service](https://github.com/kobi2294/OracleWeek2019/commit/0ecb77d9b1da9256aa493e023530ab839bd07f4c) | Added colors model, data and service |
+| 13 | [Search UI](https://github.com/kobi2294/OracleWeek2019/commit/38b7583d05d24bc44c6602e198c513e25faf12ea) | Added search box and results presentation |
